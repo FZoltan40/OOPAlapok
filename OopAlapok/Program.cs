@@ -26,9 +26,10 @@ namespace OopAlapok
             }
         }
 
-        public string Kiir()
+
+        public override string ToString()
         {
-            return $"A tanulo neve {nev}";
+            return $"A tanulo neve {nev} életkora {kor}";
         }
 
     }
@@ -37,9 +38,9 @@ namespace OopAlapok
         static void Main(string[] args)
         {
             Szemely tanulo = new Szemely("Kiss Péter");
-            Console.WriteLine(tanulo.Kiir());
-            tanulo.Kor = -2;
-            Console.WriteLine(tanulo.Kor);
+            tanulo.Kor = 34;
+
+            Console.WriteLine(tanulo);
 
             //Console.WriteLine(tanulo);
             //Console.WriteLine(tanulo.kor);
