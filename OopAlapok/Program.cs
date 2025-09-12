@@ -2,6 +2,20 @@
 
 namespace OopAlapok
 {
+    class Bankszamla
+    {
+        private int egyenleg;
+
+        public void Betesz()
+        {
+
+        }
+
+        public void Kivesz()
+        {
+
+        }
+    }
     class Szemely
     {
         private string nev;
