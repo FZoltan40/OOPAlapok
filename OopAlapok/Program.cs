@@ -5,7 +5,7 @@ namespace OopAlapok
 {
     public class Bankszamla
     {
-        private int egyenleg;
+        private uint egyenleg;
 
         public void Betesz()
         {
@@ -36,6 +36,18 @@ namespace OopAlapok
             }
         }
 
+
+
+    }
+
+    public class Dolgozo : Szemely
+    {
+        private int Ber;
+
+        public override void Kiir()
+        {
+            Console.WriteLine("Én egy dolgozó vagyok.");
+        }
     }
     public class Szemely
     {
@@ -67,6 +79,11 @@ namespace OopAlapok
             return $"A tanulo neve {nev} életkora {kor}";
         }
 
+        public virtual void Kiir()
+        {
+            Console.WriteLine("Én egy hallagató vagyok.");
+        }
+
     }
     internal class Program
     {
@@ -95,8 +112,11 @@ namespace OopAlapok
                 Console.WriteLine(item.Nev);
             }
 
-            //Console.WriteLine(tanulo);
-            //Console.WriteLine(tanulo.kor);
+            Hallgato h2 = new Hallgato();
+            h2.Kiir();
+            Dolgozo d2 = new Dolgozo();
+            d2.Kiir();
+
         }
     }
 }
