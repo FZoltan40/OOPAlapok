@@ -40,12 +40,6 @@ namespace OopAlapok
         protected string nev;
         private int kor;
 
-        public Szemely(string Nev)
-        {
-            nev = Nev;
-
-        }
-
         public int Kor
         {
             get { return kor; }
@@ -59,6 +53,12 @@ namespace OopAlapok
             }
         }
 
+        public string Nev
+        {
+            get { return nev; }
+            set { nev = value; }
+        }
+
 
         public override string ToString()
         {
@@ -70,7 +70,8 @@ namespace OopAlapok
     {
         static void Main(string[] args)
         {
-            Szemely tanulo = new Szemely("Kiss Péter");
+            Szemely tanulo = new Szemely();
+            tanulo.Nev = "Kiss péter";
             tanulo.Kor = 34;
 
             Console.WriteLine(tanulo);
