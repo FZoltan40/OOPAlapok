@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 
 namespace OopAlapok
 {
@@ -23,6 +24,7 @@ namespace OopAlapok
 
         public string NeptunKod
         {
+
             get { return neptunkod; }
             set
             {
@@ -75,6 +77,23 @@ namespace OopAlapok
             tanulo.Kor = 34;
 
             Console.WriteLine(tanulo);
+
+            List<Hallgato> nevsor = new List<Hallgato>();
+
+            for (int i = 0; i < 3; i++)
+            {
+                Hallgato h1 = new Hallgato();
+                Console.Write($"Kérem {i + 1}. nevet:");
+                h1.Nev = Console.ReadLine();
+                Console.Write($"Kérem {i + 1}. életkort:");
+                h1.Kor = int.Parse(Console.ReadLine());
+                nevsor.Add(h1);
+            }
+
+            foreach (var item in nevsor)
+            {
+                Console.WriteLine(item.Nev);
+            }
 
             //Console.WriteLine(tanulo);
             //Console.WriteLine(tanulo.kor);
