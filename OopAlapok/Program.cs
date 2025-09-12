@@ -7,15 +7,28 @@ namespace OopAlapok
         private string nev;
         private int kor;
 
-        public Szemely(string Nev, int Kor)
+        public Szemely(string Nev)
         {
             nev = Nev;
-            kor = Kor;
+
+        }
+
+        public int Kor
+        {
+            get { return kor; }
+            set
+            {
+                if (value > 0)
+                {
+                    kor = value;
+                }
+
+            }
         }
 
         public string Kiir()
         {
-            return $"A tabzlo neve {nev} életkora {kor}";
+            return $"A tanulo neve {nev}";
         }
 
     }
@@ -23,10 +36,12 @@ namespace OopAlapok
     {
         static void Main(string[] args)
         {
-            Szemely tanulo = new Szemely("Kiss Péter", 35);
+            Szemely tanulo = new Szemely("Kiss Péter");
             Console.WriteLine(tanulo.Kiir());
+            tanulo.Kor = -2;
+            Console.WriteLine(tanulo.Kor);
 
-            //Console.WriteLine(tanulo.nev);
+            //Console.WriteLine(tanulo);
             //Console.WriteLine(tanulo.kor);
         }
     }
