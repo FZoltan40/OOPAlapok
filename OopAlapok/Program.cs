@@ -20,10 +20,24 @@ namespace OopAlapok
     public class Hallgato : Szemely
     {
         private string neptunkod;
+
+        public string NeptunKod
+        {
+            get { return neptunkod; }
+            set
+            {
+                if (value.Length <= 6)
+                {
+                    neptunkod = value;
+                }
+
+            }
+        }
+
     }
     public class Szemely
     {
-        private string nev;
+        protected string nev;
         private int kor;
 
         public Szemely(string Nev)
