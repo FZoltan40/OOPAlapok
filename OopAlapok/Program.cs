@@ -2,7 +2,7 @@
 
 namespace OopAlapok
 {
-    class Bankszamla
+    public class Bankszamla
     {
         private int egyenleg;
 
@@ -16,7 +16,12 @@ namespace OopAlapok
 
         }
     }
-    class Szemely
+
+    public class Hallgato : Szemely
+    {
+        private string neptunkod;
+    }
+    public class Szemely
     {
         private string nev;
         private int kor;
